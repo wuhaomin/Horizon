@@ -1,9 +1,19 @@
 {
   "ai": {
-    "provider": "deepseek",
-    "model": "deepseek-v4-flash",
-    "base_url": "https://api.deepseek.com",
-    "api_key_env": "DEEPSEEK_API_KEY",
+    "models": [
+      {
+        "provider": "openai",
+        "model": "sensenova-6.8-flash-lite",
+        "base_url": "https://token.sensenova.cn/v1",
+        "api_key_env": "SENSENOVA_API_KEY"
+      },
+      {
+        "provider": "openai",
+        "model": "sensenova-6.9-flash",
+        "base_url": "https://token.sensenova.cn/v1",
+        "api_key_env": "SENSENOVA_API_KEY"
+      }
+    ],
     "temperature": 0.3,
     "max_tokens": 8192,
     "throttle_sec": 1,
@@ -11,8 +21,8 @@
       "zh",
       "en"
     ],
-    "analysis_concurrency": 5,
-    "enrichment_concurrency": 5
+    "analysis_concurrency": 3,
+    "enrichment_concurrency": 3
   },
   "processing": {
     "profiles_dir": "profiles",
@@ -116,7 +126,7 @@
       {
         "name": "LWN.net",
         "url": "https://lwn.net/headlines/full_text?key=${LWN_KEY}",
-        "enabled": true,
+        "enabled": false,
         "category": "linux-kernel",
         "profile": "tech-news"
       }
