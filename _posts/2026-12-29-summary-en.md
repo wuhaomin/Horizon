@@ -6,472 +6,357 @@ lang: "en"
 ---
 
 {% raw %}
-> From 47 items, 21 important content pieces were selected
+> From 24 items, 15 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [NVIDIA Warp: Python framework for GPU-accelerated simulation](#item-tech-news-1) ⭐️ 8.0/10
-2. [MinerU: open-source PDF/Office to LLM-ready markdown tool](#item-tech-news-2) ⭐️ 8.0/10
-3. [Anthropic removes Claude Desktop fraud-prevention test](#item-tech-news-3) ⭐️ 8.0/10
-4. [Ansible Galaxy registry breach prompts integrity checks](#item-tech-news-4) ⭐️ 8.0/10
-5. [China's first AI law draft submitted for initial review](#item-tech-news-5) ⭐️ 8.0/10
-6. [Cacti critical flaw allows unauthenticated admin creation under nginx](#item-tech-news-6) ⭐️ 8.0/10
-7. [0x0funky/agent-sprite-forge generates 2D game art and browser games](#item-tech-news-7) ⭐️ 7.0/10
-8. [Lusor repository brings AI agents to real mobile devices](#item-tech-news-8) ⭐️ 7.0/10
-9. [Google OR-Tools trends on GitHub with 605 daily stars](#item-tech-news-9) ⭐️ 7.0/10
-10. [Morris Worm original source code recovered after 38 years](#item-tech-news-10) ⭐️ 7.0/10
-11. [Umber-Finch-check detects Claude Desktop's hidden device check](#item-tech-news-11) ⭐️ 7.0/10
-12. [Linux man-pages project loses maintainer as funding runs out](#item-tech-news-12) ⭐️ 7.0/10
-13. [Every documented 'rogue AI' incident was prompted, article argues](#item-tech-news-13) ⭐️ 7.0/10
-14. [Unitree Open-Sources Dex5-S Pen-Spinning and Visual Teleoperation Skills](#item-tech-news-14) ⭐️ 7.0/10
-15. [Google engineers prototype Chrome's top UI in Rust](#item-tech-news-15) ⭐️ 7.0/10
-16. [Moore Threads launches KUAE 3.0 100k-card cluster for 10T-parameter AI training](#item-tech-news-16) ⭐️ 7.0/10
+1. [NVIDIA Warp: GPU-accelerated Python framework for simulation and robotics](#item-tech-news-1) ⭐️ 8.0/10
+2. [MinerU converts complex PDFs and Office docs into LLM-ready markdown/JSON](#item-tech-news-2) ⭐️ 8.0/10
+3. [Ansible Galaxy registry breached; users urged to verify collections](#item-tech-news-3) ⭐️ 8.0/10
+4. [Morris Worm source code recovered after 38 years](#item-tech-news-4) ⭐️ 8.0/10
+5. [Anthropic removes hidden Claude Desktop fraud-prevention test after privacy backlash](#item-tech-news-5) ⭐️ 8.0/10
+6. [Agent Sprite Forge turns prompts into playable 2D browser games](#item-tech-news-6) ⭐️ 7.0/10
+7. [Horizon: AI-Powered Personalized News Radar](#item-tech-news-7) ⭐️ 7.0/10
+8. [Agent WeChat: Rust-based open-source WeChat client alternative](#item-tech-news-8) ⭐️ 7.0/10
+9. [Decepticon: Python autonomous red team agent trends on GitHub](#item-tech-news-9) ⭐️ 7.0/10
+10. [Google OR-Tools optimization library trends on GitHub](#item-tech-news-10) ⭐️ 7.0/10
+11. [Moltskin-Browser: open-source anti-detect Chromium for AI agents](#item-tech-news-11) ⭐️ 7.0/10
+12. [Inside the Mind of a DeepSeek Engineer](#item-tech-news-12) ⭐️ 7.0/10
 
 **Technology Blog**
-1. [MAGI-2 on vLLM-Omni: Day-0 Support for a 482B MoE Diffusion Model](#item-tech-blog-1) ⭐️ 8.0/10
-2. [vime v0.4.0: Faster, More Reliable RL Training Across Hardware](#item-tech-blog-2) ⭐️ 8.0/10
+1. [Serving MAGI-2 on vLLM-Omni: Memory and Latency Tradeoffs](#item-tech-blog-1) ⭐️ 7.0/10
+2. [vime v0.4.0: Faster Rollouts, Sparse Sync, Ascend Support](#item-tech-blog-2) ⭐️ 5.0/10
 
 **Financial News**
-1. [2026 in six charts: AI, oil, and the Fed](#item-finance-news-1) ⭐️ 8.0/10
-2. [US Defense Department removes CXMT from Chinese military company list](#item-finance-news-2) ⭐️ 7.0/10
-3. [Ant Group-incubated AI firm RobbyAnt raises 6 billion yuan in Series A round](#item-finance-news-3) ⭐️ 7.0/10
+1. [2026 in review: record stocks, AI swings, oil shocks, and a Fed pivot](#item-finance-news-1) ⭐️ 8.0/10
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [NVIDIA Warp: Python framework for GPU-accelerated simulation](https://github.com/NVIDIA/warp) ⭐️ 8.0/10
+### [NVIDIA Warp: GPU-accelerated Python framework for simulation and robotics](https://github.com/NVIDIA/warp) ⭐️ 8.0/10
 
-NVIDIA's Warp is a Python framework that provides a JIT-compiled Python-to-CUDA pipeline, enabling GPU-accelerated simulation, robotics, and machine learning workloads. It is trending on GitHub today with 680 new stars, bringing its total to 8,827. The framework is available on GitHub for immediate use.
+NVIDIA/warp is a trending Python framework that JIT-compiles regular Python functions into efficient kernel code for CPU or GPU execution, targeting physics simulation, robotics, geometry processing, and machine learning. The repository has accumulated 8,837 total stars, including 680 stars in the past day, reflecting rapid community traction. The framework is backed by NVIDIA and is available as an open-source project on GitHub.
 
-github · NVIDIA · Dec 29, 06:45
+github · NVIDIA · Dec 29, 07:17
 
-**「Background」** Warp is an open-source Python framework from NVIDIA that JIT-compiles regular Python functions into kernel code for CPU or GPU execution, targeting simulation, robotics, and machine learning workloads.
+**「Background」** Warp is designed to let developers write simulation and machine learning code in Python while achieving GPU-level performance through just-in-time compilation. The framework includes a rich set of primitives for physics simulation, robotics, and geometry processing, and is documented in the official NVIDIA Warp documentation.
+
+**「Impact」** For developers working on GPU-accelerated simulation, robotics, or machine learning, Warp offers a way to avoid writing low-level CUDA code while still targeting GPU hardware. The framework's rapid adoption suggests growing interest in Python-based high-performance computing, though users should evaluate performance benchmarks against their specific workloads before relying on it in production.
 
 <details><summary>References</summary>
 <ul>
+<li><a href="https://github.com/NVIDIA/warp">NVIDIA / warp : A Python framework for GPU -accelerated simulation ...</a></li>
 <li><a href="https://nvidia.github.io/warp/stable/">NVIDIA Warp Documentation — Warp 1.20.1</a></li>
-<li><a href="https://developer.nvidia.com/warp-python">Warp Python | NVIDIA Developer</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#GPU computing`, `#Python`, `#simulation`, `#robotics`, `#machine learning`
+**Tags**: `#GPU computing`, `#simulation`, `#robotics`, `#machine learning`, `#Python framework`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [MinerU: open-source PDF/Office to LLM-ready markdown tool](https://github.com/opendatalab/MinerU) ⭐️ 8.0/10
+### [MinerU converts complex PDFs and Office docs into LLM-ready markdown/JSON](https://github.com/opendatalab/MinerU) ⭐️ 8.0/10
 
-MinerU, an open-source Python tool that converts complex PDFs and Office documents into LLM-ready markdown/JSON, reached 88,626 GitHub stars, adding 1,071 stars today. The tool is available on GitHub and targets agentic workflows that need structured document parsing.
+MinerU is an open-source Python library that converts complex PDFs and Office documents into LLM-ready markdown or JSON, addressing a key data preprocessing bottleneck for agentic AI workflows. The repository has accumulated 88,659 stars, with 1,071 stars added today, indicating strong community adoption. The tool handles tables, formulas, and layout, making it a practical utility for practitioners preparing document data for language models.
 
-github · opendatalab · Dec 29, 06:45
+github · opendatalab · Dec 29, 07:17
 
-**「Background」** LLM and agentic workflows often need to ingest unstructured documents such as PDFs and Office files, which are not directly usable as text. MinerU is a Python tool that addresses this by converting such documents into structured markdown or JSON.
+**「Background」** Document parsing is a prerequisite for feeding unstructured content into language models, and existing tools often struggle with complex layouts, tables, and formulas. MinerU builds on this need by offering a Python-based solution that transforms such documents into structured formats suitable for LLM workflows.
 
-**「Impact」** For developers building agentic workflows, MinerU provides a ready-made Python tool to convert complex PDFs and Office documents into LLM-ready markdown/JSON, reducing the need for custom parsing code.
+**「Impact」** For developers and organizations building agentic AI pipelines, MinerU provides a concrete tool to automate the conversion of complex documents into LLM-ready formats, potentially reducing manual preprocessing effort. The high star count and daily growth suggest broad community validation, though the description does not include specific performance benchmarks or novel method details.
 
-**Tags**: `#document parsing`, `#LLM`, `#PDF processing`, `#markdown conversion`, `#open source`
+**Tags**: `#document parsing`, `#LLM data preparation`, `#open source`, `#Python`, `#AI workflows`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [Anthropic removes Claude Desktop fraud-prevention test](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) ⭐️ 8.0/10
+### [Ansible Galaxy registry breached; users urged to verify collections](https://lava.security/blog/ansible-galaxy-compromise) ⭐️ 8.0/10
 
-Anthropic has removed a fraud-prevention test from Claude Desktop that ran on fewer than 10% of Free, Pro, Max, and Ultra accounts between December 15 and 27, and says it is deleting the data collected. The company states the test did not read chats, documents, or typed content, and was not run on Team or Enterprise accounts. Anthropic acknowledged the device-inspection code was broader than necessary to identify fraudulent accounts. These are Anthropic's own statements; the company has not published an independent audit or measurement of the test's scope.
+Ansible Galaxy's official registry was compromised in a supply-chain attack that began on December 7, 2026, when an attacker exploited a zero-day vulnerability in Galaxy's production infrastructure. Lava discovered the breach on December 26 and reported it to Red Hat the same day; Galaxy has been offline since. StepSecurity recovered the attacker's uploads and verified 1,026 collection versions, finding that the malicious code targeted Galaxy credentials and users' GitHub OAuth tokens, though token theft remains unconfirmed. Organizations that downloaded collections from Galaxy since December 7, directly or through a mirror or cache, should verify the integrity of those collections.
 
-hackernews · matthieu\_bl · Dec 29, 01:18 · [Discussion](https://news.ycombinator.com/item?id=51097445)
+hackernews · geerlingguy · Dec 28, 17:00 · [Discussion](https://news.ycombinator.com/item?id=51090466)
 
-**「Background」** Anthropic's removal follows a privacy backlash over a hidden device-inspection module in Claude Desktop. The company acknowledged that the code used for the check was broader than necessary to identify fraudulent accounts, and has begun deleting the information collected during the exercise.
+**「Background」** Ansible Galaxy is the public registry where teams download shared Ansible automation code, including collections and roles. The attack exploited a zero-day vulnerability in Galaxy's production infrastructure, allowing the attacker to upload malicious collections designed to run on Galaxy's servers and steal credentials. Lava reported the compromise to Red Hat on December 26, and Galaxy has been offline since.
 
-**「Impact」** Affected users cannot verify from Anthropic's statement whether their account was included in the test, since the company did not provide a per-account check or disclosure mechanism; the only stated remediation is deletion of the collected data.
+**「Impact」** Organizations that downloaded collections from Ansible Galaxy since December 7, directly or through a mirror or cache, should verify the integrity of those collections, as the malicious uploads targeted Galaxy credentials and users' GitHub OAuth tokens. StepSecurity's verification of 1,026 collection versions provides a basis for checking exposure, though token theft remains unconfirmed.
 
-**「Community discussion」** Commenters argue that Anthropic's transparency is incomplete: the list of collected data is not necessarily exhaustive, and the company offered no apology or admission of wrongdoing, acting only after being publicly exposed. One commenter also noted that Anthropic did not answer its own question about whether individual accounts were included.
+**「Community Discussion」** Commenters highlighted the broader risk to package manager repositories, with one noting that they are 'at highest risk right now.' Another commenter, who had previously advocated for self-hosting open-source alternatives, suggested keeping exposed services behind a VPN to minimize attack surface, while a third pointed to a related discussion on the same incident.
 
 <details><summary>References</summary>
 <ul>
+<li><a href="https://lava.security/blog/ansible-galaxy-compromise">Lava Uncovers Breach of Ansible’s Official Registry | LAVA</a></li>
+<li><a href="https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html">Hackers Breached Ansible Galaxy and Planted Code Targeting Users...</a></li>
+<li><a href="https://csoh.org/breaches/ansible-galaxy.html">Ansible Galaxy 2026 Breach Kill Chain - CSOH</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#supply-chain security`, `#Ansible`, `#DevOps`, `#open source`, `#incident response`
+
+---
+
+<a id="item-tech-news-4"></a>
+### [Morris Worm source code recovered after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm) ⭐️ 8.0/10
+
+The original source code of the 1988 Morris Worm has been recovered and publicly released after 38 years. The code, which was obtained for Robert Morris's trial and then lost, is now available on the Internet Archive. This release provides a rare primary artifact for studying one of the most influential early internet security incidents, as previous knowledge of the worm came primarily from decompilations and analysis reports.
+
+hackernews · WaluigiBSOD · Dec 28, 22:13 · [Discussion](https://news.ycombinator.com/item?id=51095312)
+
+**「Background」** The Morris Worm, released on November 2, 1988, was a self-replicating program that affected VAX computers and SUN-3 workstations running Berkeley UNIX, infecting approximately 6,000 machines—roughly 10% of the internet at the time. The code was obtained for Robert Morris's trial, declared too dangerous, and then lost, leaving researchers to rely on decompilations and reports for decades.
+
+**「Impact」** Security researchers and historians now have direct access to the original worm code, enabling more accurate analysis of the 1988 incident and its technical details. This release may also help modern developers understand early malware techniques and the evolution of security vulnerabilities, though the code's historical significance is greater than its immediate practical application.
+
+**「Community Discussion」** Commenters noted that Robert T. Morris, the worm's creator, was a cofounder of ViaWeb and Y Combinator with Paul Graham, and questioned whether the author attempted to contact him directly. One commenter also asked whether the author tried a FOIA request to any three-letter agencies, while another questioned whether older incidents like the Morris Worm remain useful for understanding modern security problems.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Morris_worm">Morris worm - Wikipedia</a></li>
+<li><a href="https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm">The recovery of the Morris Worm &#x27;s original source code , after 38...</a></li>
+<li><a href="https://www.zdnet.com/article/the-morris-worm-internet-malware-turns-25/">The Morris Worm : Internet malware turns 25 - ZDNET</a></li>
+<li><a href="https://www.stork.ai/blog/the-bug-that-broke-the-internet">The Morris Worm : How the First Internet Bug Created... | Stork.AI</a></li>
+<li><a href="https://www.chaintech.network/blog/1988-the-morris-worm-incident-a-turning-point-in-cybersecurity-history/">1988 - The Morris Worm Incident: A Turning Point in Cybersecurity ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#cybersecurity`, `#Morris Worm`, `#historical software`, `#source code recovery`, `#internet history`
+
+---
+
+<a id="item-tech-news-5"></a>
+### [Anthropic removes hidden Claude Desktop fraud-prevention test after privacy backlash](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) ⭐️ 8.0/10
+
+Anthropic has removed a hidden fraud-prevention test from Claude Desktop after it was found to collect hashed device identifiers, including TPM keys, hardware serial numbers, and machine IDs, from fewer than 10% of Free, Pro, Max, and Ultra accounts between December 15 and 27. The company says it is deleting the collected data and that the test did not read chats, documents, or typed input, but it did not run on Team or Enterprise accounts. Anthropic acknowledged the code was broader than required, and the removal is available in Claude Desktop versions 20.3155.2 and 19.39161.8, both released on December 28.
+
+hackernews · matthieu\_bl · Dec 29, 01:18 · [Discussion](https://news.ycombinator.com/item?id=51097445)
+
+**「Background」** The test was first exposed by community analysis of the Claude Desktop Windows build, which identified a device-inspection module called "Umber Finch" that performed 153 system queries and generated a report with 136 fields, including antivirus and Windows Defender status, BitLocker encryption details, listening TCP ports, and checks for virtual machines, proxies, and software hooks. Anthropic's public statement did not disclose the full scope of collected fields, only listing examples that "included" certain identifiers.
+
+**「Impact」** Users of Claude Desktop on Windows should update to version 20.3155.2 or 19.39161.8 to ensure the device-check module is removed, as it remains present in version 20.3155.1. Anthropic's disclosure that it is deleting the collected data does not confirm whether all hashed identifiers were purged, and the company has not stated whether affected users will be individually notified.
+
+**「Community Discussion」** Commenters criticized Anthropic for asking whether a user's account was included and then not answering that question, and for listing only some collected fields without confirming the full scope. Several argued the test was likely illegal under European data protection law and that it was not disclosed in the privacy policy, while one commenter questioned how this differs from other call-home telemetry.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash">Anthropic removes hidden Claude Desktop module after privacy ...</a></li>
+<li><a href="https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/">Anthropic Faces Backlash After Confirming Claude Desktop Spying</a></li>
 <li><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Removing a fraud prevention test from Claude</a></li>
-<li><a href="https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash">Anthropic removes hidden Claude Desktop module after privacy...</a></li>
+<li><a href="https://news.sulat.com/2026/12/28/claude-desktop-device-check/">Anthropic turns off Claude Desktop’s hidden device check</a></li>
 <li><a href="https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-withdraws-claude-fraud-prevention-test-amid-privacy-concerns-says-data-will-be-deleted/articleshow/137129311.cms">Anthropic withdraws Claude fraud-prevention test amid privacy ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#隐私`, `#安全`, `#Anthropic`, `#Claude`, `#设备指纹`
-
----
-
-<a id="item-tech-news-4"></a>
-### [Ansible Galaxy registry breach prompts integrity checks](https://lava.security/blog/ansible-galaxy-compromise) ⭐️ 8.0/10
-
-A reported supply-chain breach of Ansible Galaxy, Ansible's official registry, has prompted integrity verification and security review for users who rely on the registry. The available item does not include the original report's technical details, affected artifacts, or confirmed remediation steps, so the scope of exposure remains unclear. Users who downloaded content from the registry are the affected group.
-
-hackernews · geerlingguy · Dec 28, 17:00 · [Discussion](https://news.ycombinator.com/item?id=51090466)
-
-**「Background」** Ansible Galaxy is the public registry where teams download shared Ansible automation code. Because registry content is consumed by automation systems, a compromise can distribute malicious code through trusted collections rather than a single direct attack.
-
-**「Impact」** Organizations that pulled collections from Galaxy since December 7, including via mirrors or caches, face a verification task: inventory installed collections and roles by version, path, and source before trusting them.
-
-**「Community discussion」** Commenters debated whether AI creates a new attack dimension and whether self-hosted services should be moved behind a VPN, while another asked how developers can determine whether a downloaded package is safe. One commenter noted that a prior comment with commands for listing installed collections and roles was removed and cross-posted to the Ansible forum.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html">Hackers Breached Ansible Galaxy and Planted Code Targeting Users...</a></li>
-<li><a href="https://lava.security/blog/ansible-galaxy-compromise">Lava Uncovers Breach of Ansible ’s Official Registry | LAVA</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#security`, `#supply chain`, `#Ansible`, `#DevOps`, `#infrastructure automation`
-
----
-
-<a id="item-tech-news-5"></a>
-### [China's first AI law draft submitted for initial review](https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html) ⭐️ 8.0/10
-
-The draft Artificial Intelligence Law of the People's Republic of China was submitted on December 28 for initial review at the 14th NPC Standing Committee's 26th session. The 6-chapter, 81-article draft covers AI development, governance, and international cooperation, and establishes a full-lifecycle safety risk prevention system, classification-based governance, and a dynamically adaptive regulatory framework. It also sets legal liability for failing safety obligations or causing safety risks or serious consequences. The draft is at the initial review stage and is not yet enacted law.
-
-telegram · zaihuapd · Dec 28, 08:18
-
-**「Background」** Initial review is the first reading in China's legislative process, after which a draft is typically revised and may undergo further readings before adoption. This submission marks the start of formal legislative consideration of China's first comprehensive national AI law, not its enactment.
-
-**「Impact」** AI developers and operators would face legal liability for failing safety obligations or causing safety risks or serious consequences once the law takes effect, and the classification-based governance mechanism would subject different AI applications to different regulatory requirements. The draft's reservation of institutional space for industry applications suggests sector-specific rules may follow.
-
-**Tags**: `#AI regulation`, `#China`, `#AI law`, `#governance`, `#policy`
+**Tags**: `#privacy`, `#AI safety`, `#Claude`, `#device fingerprinting`, `#data collection`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [Cacti critical flaw allows unauthenticated admin creation under nginx](https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html) ⭐️ 8.0/10
+### [Agent Sprite Forge turns prompts into playable 2D browser games](https://github.com/0x0funky/agent-sprite-forge) ⭐️ 7.0/10
 
-Cacti versions 1.2.0 through 1.2.31 are affected by a critical vulnerability \(CVSS 9.8, tracked as GHSA-qpc4-4j9q-wc9g\) that lets an unauthenticated attacker create a permanent administrator account when nginx passes requests to PHP-FPM without first checking whether the requested file exists. The advisory lists no fixed release, and public proof-of-concept code is already available. Researchers reproduced the issue in the lab and found three configurations that block the attack; there are no confirmed real-world exploits and no CVE has been assigned yet.
+Agent Sprite Forge is a Python-based set of agent skills that converts natural-language prompts into 2D game art and playable browser games. The repository, which has 11,518 stars and gained 1,492 stars today, includes skills for generating characters, moves, maps, and full game assembly. The pipeline lets users create a character still, then turn it into idle, run, attack, and hurt animations exported for Godot, Aseprite, or a web game.
 
-telegram · zaihuapd · Dec 28, 13:57
+github · 0x0funky · Dec 29, 07:17
 
-**「Background」** Cacti is a PHP-based network monitoring tool. In some nginx deployments, the web server hands requests to PHP-FPM without first verifying that the requested file exists; PHP's path-info handling can then process a crafted request as a different script than intended, which is the condition that enables this account-creation flaw.
+**「Background」** The project builds on agent skill frameworks such as Claude Code, Codex, and Grok, where skills are reusable commands that an AI agent can invoke. The core skills are $generate2dsprite and $generate2dmap, which produce game-ready 2D assets from a prompt, and a video-to-sprite step that converts an approved still into a full animated sprite set.
 
-**「Impact」** Administrators running affected Cacti versions behind such an nginx configuration should restrict access to the web interface, add a file-existence check for the PHP location, or set cgi.fix\_pathinfo=0, and audit existing accounts and SNMP strings, because a public PoC exists and no patched release is available.
-
-**Tags**: `#security`, `#vulnerability`, `#Cacti`, `#nginx`, `#PHP-FPM`
-
----
-
-<a id="item-tech-news-7"></a>
-### [0x0funky/agent-sprite-forge generates 2D game art and browser games](https://github.com/0x0funky/agent-sprite-forge) ⭐️ 7.0/10
-
-The Python repository 0x0funky/agent-sprite-forge is trending on GitHub for agent skills that turn a request into 2D game art—characters, moves, and maps—and, according to its description, complete games playable in the browser. It has 11,465 total stars and gained 1,492 stars today. The supplied metadata does not detail the generation pipeline, supported engines, or output formats.
-
-github · 0x0funky · Dec 29, 06:45
-
-**「Background」** The repository distributes its capabilities as agent skills for Claude Code, Codex, Grok and Antigravity. Its setup can use a signed-in Codex, Antigravity or Grok CLI, with API keys optional.
+**「Impact」** For game developers using AI-assisted workflows, this tool reduces the manual effort of creating sprite sheets and maps, with exports compatible with Godot, Aseprite, and browser-based games. Users can generate a full playable game from a single prompt, though the project is new and lacks detailed technical documentation or benchmarks.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://github.com/0x0funky/agent-sprite-forge">GitHub - 0 x 0 funky / agent - sprite - forge : Agent skills that turn a request...</a></li>
-<li><a href="https://github.com/0x0funky/agent-sprite-forge/blob/main/README.md">agent-sprite-forge/README.md at main · 0x0funky ... - GitHub</a></li>
+<li><a href="https://heatdrop.ai/repo/0x0funky/agent-sprite-forge">0 x 0 funky / agent - sprite - forge — heatdrop</a></li>
+<li><a href="https://hysenlabs.com/projects/0x0funky-agent-sprite-forge">agent - sprite - forge : one still to a full sprite set</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI agents`, `#game development`, `#generative AI`, `#2D art`, `#Python`
+**Tags**: `#generative AI`, `#game development`, `#agent skills`, `#2D art`, `#browser games`
+
+---
+
+<a id="item-tech-news-7"></a>
+### [Horizon: AI-Powered Personalized News Radar](https://github.com/Thysrael/Horizon) ⭐️ 7.0/10
+
+Horizon is a trending open-source Python tool that uses AI to build personalized news radars, aiming to filter out noise and surface relevant technology news. The project has gained 23,026 total stars with 1,853 stars today, indicating strong community interest. It is designed to help software engineers and AI practitioners reduce noise in tech news, though the repository's technical depth and maturity are unclear.
+
+github · Thysrael · Dec 29, 07:17
+
+**「Background」** The concept of AI-curated news filtering addresses the growing challenge of information overload in technology news, where practitioners must sift through vast amounts of content to find relevant updates. Horizon positions itself as a tool to automate this filtering process using AI, though the specific algorithms or models used are not detailed in the source material.
+
+**「Impact」** For software engineers and AI practitioners, Horizon offers a potential solution to streamline news consumption, but the lack of technical documentation means users should verify the project's capabilities and compatibility before relying on it for daily use.
+
+**Tags**: `#AI`, `#news-aggregation`, `#open-source`, `#Python`, `#personalization`
 
 ---
 
 <a id="item-tech-news-8"></a>
-### [Lusor repository brings AI agents to real mobile devices](https://github.com/lusor-ai/lusor) ⭐️ 7.0/10
+### [Agent WeChat: Rust-based open-source WeChat client alternative](https://github.com/thisnick/agent-wechat) ⭐️ 7.0/10
 
-The lusor-ai/lusor repository, written in TypeScript, is trending on GitHub with 2,824 stars, including 920 added today. Its description says it is for deploying real iPhones and Android devices in the cloud at scale to bring AI agents to mobile. The listing provides no implementation details or benchmark results.
+thisnick/agent-wechat is a rapidly trending open-source Rust project that provides an alternative WeChat client with desktop, CLI, API, and AI agent \(OpenClaw\) interfaces. The project has accumulated 4,314 total stars, with 841 stars added today, indicating strong community interest. The tool's \`wx serve\` command communicates directly with WeChat servers without requiring the official WeChat app or desktop client, and it can adopt an existing WeChat for Linux profile with its history intact.
 
-github · lusor-ai · Dec 29, 06:45
+github · thisnick · Dec 29, 07:17
 
-**「Background」** Lusor's GitHub organization says its tools can drive real iPhones and Android phones from assistants including Claude, ChatGPT, Cursor, Codex, Grok, Hermes, and Pi, or from code through @lusor/sdk, phone-cli, and npx lusor-ai. The project site says Android 12 or later requires installing Lusor Launcher, approving a sign-in code on a computer, and enabling the Lusor agent accessibility service. The repository is MIT-licensed and notes that a Lusor Harness score came from a production build on November 9, 2026 using DeepSeek V4.1 Flash, while the open-source release is a separate version that has not been benchmarked.
+**「Background」** WeChat is a major messaging platform, but its official client offers limited programmatic access for automation and AI integration. This project addresses that gap by providing a Rust-based alternative that exposes WeChat functionality through CLI, API, and AI agent interfaces, enabling developers to build automation tools and AI workflows around the platform.
+
+**「Impact」** Developers building automation or AI agent tools for WeChat gain a concrete alternative to the official client, with the ability to run headless via \`wx serve\` and reuse existing WeChat for Linux profiles. The project's rapid star growth suggests significant developer interest, though the source description lacks detail on architecture, security, or compliance considerations.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/lusor-ai/lusor">GitHub - lusor - ai / lusor : Put AI agents to work on your phone.</a></li>
-<li><a href="https://lusor.ai/">Lusor: Mobile infrastructure for AI agents</a></li>
-<li><a href="https://github.com/lusor-ai">Lusor · GitHub</a></li>
+<li><a href="https://github.com/thisnick/agent-wechat">GitHub - thisnick / agent - wechat : Open source WeChat client ...</a></li>
+<li><a href="https://thisnick.github.io/agent-wechat/">agent - wechat | agent - wechat</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI agents`, `#mobile testing`, `#cloud device farm`, `#automation`, `#TypeScript`
+**Tags**: `#open source`, `#Rust`, `#WeChat client`, `#AI agents`, `#developer tools`
 
 ---
 
 <a id="item-tech-news-9"></a>
-### [Google OR-Tools trends on GitHub with 605 daily stars](https://github.com/google/or-tools) ⭐️ 7.0/10
+### [Decepticon: Python autonomous red team agent trends on GitHub](https://github.com/BitterSecurity/Decepticon) ⭐️ 7.0/10
 
-Google OR-Tools, a mature open-source operations research library written in C++, is trending on GitHub with 605 stars in a day, bringing its total to 16,700. The source does not identify a specific release or feature behind the surge, so the change is limited to visibility rather than a documented capability.
+BitterSecurity's Decepticon, an open-source Python autonomous hacking agent for red team operations, is trending on GitHub with 28,806 stars, including 1,546 added in a single day. The repository describes the project as an "Autonomous Hacking Agent for Red Team" but provides no technical details on architecture, capabilities, or validation. The project is a Bitter Security product, and its site describes it as coordinating specialist agents, tools, infrastructure, and evidence within a user-approved scope.
 
-github · google · Dec 29, 06:45
+github · BitterSecurity · Dec 29, 07:17
 
-**「Background」** OR-Tools is Google's open-source operations research library, written in C++.
+**「Background」** Decepticon is one of 14 repositories under the Bitter Security GitHub organization, which also lists an "Autonomous Red Teaming Multi-Agent" project. The project's website frames Decepticon as coordinating specialist agents, tools, infrastructure, and evidence inside a scope the user approves, indicating a multi-agent design rather than a single monolithic tool.
 
-**「Impact」** For developers, OR-Tools provides solvers for linear programming, mixed-integer programming, and constraint programming, which are used in production for warehouse robot fleet routing and scheduling.
+**「Impact」** For security engineers and red teamers, Decepticon offers a potentially reusable LLM-driven agent framework for offensive security, but the absence of published architecture, capability details, or independent validation means its practical effectiveness and safety boundaries remain unverified. Teams considering it should treat the repository's claims as unproven until technical documentation or testing results are available.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.tfmpage.com/technology/googles-locus-robotics-fleet-management-optimized-by-google.html">Google ’s Locus Robotics Fleet Management Optimized by Google OR ...</a></li>
-<li><a href="https://www.linkedin.com/pulse/solving-linear-programming-problem-using-or-tools-sureshkumar-yunqc">Solving a Linear Programming Problem Using OR - Tools</a></li>
+<li><a href="https://github.com/BitterSecurity">Bitter Security - GitHub</a></li>
+<li><a href="https://decepticon.red/">Decepticon</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#optimization`, `#operations-research`, `#linear-programming`, `#constraint-programming`, `#C++`
+**Tags**: `#security`, `#AI agents`, `#red teaming`, `#open source`, `#Python`
 
 ---
 
 <a id="item-tech-news-10"></a>
-### [Morris Worm original source code recovered after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm) ⭐️ 7.0/10
+### [Google OR-Tools optimization library trends on GitHub](https://github.com/google/or-tools) ⭐️ 7.0/10
 
-The original source code of the Morris Worm, one of the first major internet worms, has been recovered after 38 years and is now publicly available on archive.org. The recovery was achieved by using the first 10 bytes of the compiled code of the worm's XOR function, which led to the identification of six new binaries. This provides historians and security educators with the actual implementation rather than relying on decompilations or contemporary analyses.
+Google OR-Tools, an open-source C++ library for operations research, is trending on GitHub with 16,721 total stars and 605 stars added today. The repository provides tools for solving optimization problems such as routing, scheduling, and constraint programming. The trending status reflects current community interest rather than a new release or feature announcement.
 
-hackernews · WaluigiBSOD · Dec 28, 22:13 · [Discussion](https://news.ycombinator.com/item?id=51095312)
+github · google · Dec 29, 07:17
 
-**「Background」** The Morris Worm, also known as the Internet worm of November 2, 1988, was a self-replicating program that affected VAX computers and SUN-3 workstations running 4.2 and 4.3 Berkeley UNIX. Earlier analyses, such as the 1989 paper "With Microscope and Tweezers," were based on decompilation rather than the original source, which had remained hidden for decades. The recovery process relied on the first 10 bytes of the compiled code of the XOR function to recover six new binaries.
+**「Background」** OR-Tools is Google's collection of optimization tools, written primarily in C++ with bindings for other languages. It is used to model and solve complex combinatorial optimization problems in areas like vehicle routing, job scheduling, and integer programming.
 
-**「Impact」** The recovered source code is now publicly available on archive.org, allowing security researchers and educators to study the worm's actual implementation rather than relying on decompilations or contemporary analyses.
+**「Impact」** The high daily star count indicates active developer interest in the library, which may lead to increased adoption for optimization tasks in software engineering and AI applications. No specific compatibility or action concerns are documented in the source material.
 
-**「Community Discussion」** One commenter questioned whether the author contacted Robert Morris and criticized the article as AI-bloated, while another provided the archive.org link to the recovered source code. A third commenter asked whether older incidents like the Morris Worm are still useful for understanding today's security problems.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Morris_worm">Morris worm - Wikipedia</a></li>
-<li><a href="https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm">The recovery of the Morris Worm &#x27;s original source code , after 38 ...</a></li>
-<li><a href="https://news.ycombinator.com/item?id=17062721">The Morris Worm source code in C – decompiled... | Hacker News</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#cybersecurity`, `#Morris Worm`, `#source code`, `#history`, `#malware analysis`
+**Tags**: `#operations research`, `#optimization`, `#C++`, `#open source`, `#constraint programming`
 
 ---
 
 <a id="item-tech-news-11"></a>
-### [Umber-Finch-check detects Claude Desktop's hidden device check](https://github.com/LayoutXML/Umber-Finch-check) ⭐️ 7.0/10
+### [Moltskin-Browser: open-source anti-detect Chromium for AI agents](https://github.com/yushui2022/Moltskin-Browser) ⭐️ 7.0/10
 
-A GitHub project called Umber-Finch-check offers Claude Desktop users a way to determine whether the app's hidden device check ran on their computer. The supplied item provides no source code or technical details, so the tool's detection method and scope are not established here.
+Moltskin-Browser is an open-source anti-detect fingerprint browser built on patched Chromium 159, offering isolated profiles, proxy support, and a local runtime for AI agents such as Claude, GPT/Codex, Antigravity, and MCP. The project is written in Python, licensed under MIT, and supports macOS, Windows, and Linux. It has reached 1,883 total stars with 532 stars today, indicating significant community traction, though the source description is promotional and lacks concrete implementation details.
 
-hackernews · prototo3 · Dec 28, 20:36 · [Discussion](https://news.ycombinator.com/item?id=51093851)
+github · yushui2022 · Dec 29, 07:17
 
-**「Background」** The check, called Umber Finch, was an encrypted file inside Claude Desktop; Anthropic's server sent the decryption key and a list of items to check when it ran, according to reports. The Umber-Finch-check project is a Python 3.9-or-newer script that users are told to download, read, and run. Anthropic later removed the check after criticism.
+**「Background」** Anti-detect browsers are tools that modify browser fingerprints to help users manage multiple accounts or automate tasks without detection. Moltskin-Browser positions itself as a local-first, open-source alternative to closed anti-detect browsers, specifically tailored for AI agent workflows that require isolated browsing environments.
 
-**「Impact」** Anthropic's support page says the fraud-prevention test ran on fewer than 10% of Free, Pro, Max, and Ultra accounts and was not run on Team or Enterprise accounts, and that Claude Desktop has been updated to remove it.
-
-**「Community discussion」** Commenters disputed whether the check was illegal because it was not mentioned in the privacy policy, while others argued it resembles ordinary call-home telemetry and that many apps can collect similar data. One commenter said such checks should be documented as steps and affected locations rather than distributed only as a downloadable script.
+**「Impact」** For developers building AI agents or multi-account automation, Moltskin-Browser offers a free, MIT-licensed alternative to proprietary anti-detect browsers, potentially reducing costs and enabling customization. However, users should verify the project's maturity and security before relying on it for production workflows, as the description lacks technical depth.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/LayoutXML/Umber-Finch-check">GitHub - LayoutXML/ Umber - Finch - check : Check whether Claude ...</a></li>
-<li><a href="https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic">Anthropic removes hidden Claude Desktop device check after criticism</a></li>
-<li><a href="https://shiftdelete.net/en/claude-desktop-umber-finch-device-check-removed">Claude Desktop update removes hidden &#x27; umber - finch &#x27; device check</a></li>
-<li><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Removing a fraud prevention test from Claude</a></li>
+<li><a href="https://github.com/yushui2022/Moltskin-Browser">yushui2022/ Moltskin - Browser : Open-source anti - detect fingerprint ...</a></li>
+<li><a href="https://etooly.eu/tools/moltskin">Moltskin : features &amp; pricing | etooly.eu</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#privacy`, `#security`, `#Claude Desktop`, `#telemetry`, `#AI assistant`
+**Tags**: `#anti-detect browser`, `#AI agents`, `#browser automation`, `#open source`, `#Chromium`
 
 ---
 
 <a id="item-tech-news-12"></a>
-### [Linux man-pages project loses maintainer as funding runs out](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) ⭐️ 7.0/10
+### [Inside the Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) ⭐️ 7.0/10
 
-The Linux man-pages project, which documents the user-space API provided by the Linux kernel and the GNU C library, is no longer being maintained after its funding ran out. Michael Kerrisk maintained the project from 2004 to 2021, and his successor has now also stepped down. Without a maintainer, the man pages will not be updated to reflect new system calls or glibc changes, leaving developers without an authoritative reference for Linux APIs.
+An insider's essay from a DeepSeek engineer offers a rare first-person view of the motivations and culture behind the open-weight AI lab, describing the engineer's personal journey and philosophical outlook. The piece is a personal narrative rather than a technical announcement, and it does not disclose new model releases, benchmarks, or product changes. The essay's value lies in its insider perspective on the human and cultural dimensions of open-source AI development, not in any new technical capability.
 
-hackernews · LawnGnome · Dec 28, 20:16 · [Discussion](https://news.ycombinator.com/item?id=51093501)
+hackernews · airhangerf15 · Dec 28, 19:51 · [Discussion](https://news.ycombinator.com/item?id=51093131)
 
-**「Background」** The man-pages project documents the user-space API provided by the Linux kernel and the GNU C library. Michael Kerrisk maintained it from 2004 to 2021 before handing it to a successor. Maintaining the pages is demanding: it requires reviewing hundreds of kernel patches, verifying glibc behavior, and tracking system calls across architectures, which is why the project has depended on external funding.
+**「Background」** DeepSeek is a Chinese AI lab known for releasing open-weight large language models, such as DeepSeek-R1 and DeepSeek-V3, under permissive licenses like MIT. The lab's releases have been notable for their strong performance relative to their training cost, making its engineering culture a subject of interest in the open-source AI community.
 
-**「Impact」** Developers and distributions that rely on man pages for kernel and glibc APIs will lose an authoritative, maintained reference as the documentation stops being updated.
+**「Impact」** For developers and users of open-weight models, the essay reinforces the practical appeal of local deployment: community benchmarks cited in the discussion show that models like DeepSeek-Flash can run on a single RTX 3090 with 256 GB of system RAM at 87.9 tok/s decode, and smaller models like Muse-Glimmer-30B can run entirely on VRAM at 435.5 tok/s decode. These figures, while not from the essay itself, illustrate the growing feasibility of running capable open models on consumer hardware, which is a key motivation for the engineer's work.
 
-**「Community discussion」** Commenters argue that AI-driven layoffs in technical writing have reduced the pool of people able to maintain such documentation, and that AI-generated text is not a substitute for carefully written reference material. One commenter recalls that the clear writing style of maintained man pages was hard to replicate, while another says they never let AI write content meant to be read by people or declarative of design.
+**「Community Discussion」** Commenters praised the essay's humanizing perspective, with one noting it feels like a hacker on the other side of the world is on their team, and another contrasting it favorably with some Anthropic engineers' public statements. A translation nuance was also highlighted: the original Chinese phrase for the 'golden age of humanity' is darker, specifically calling it an illusion, which the English translation softens.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://news.ycombinator.com/item?id=51093501">Linux man - pages are no longer maintained due to lack of funding</a></li>
-<li><a href="https://man7.org/linux/man-pages/man7/man-pages.7.html">man - pages (7) - Linux manual page</a></li>
-<li><a href="https://kingliber.com/the-digital-bedrock-linux-foundation-secures-second-year-of-funding-for-core-man-pages-project/">The Digital Bedrock: Linux Foundation Secures Second Year of...</a></li>
+<li><a href="https://computingforgeeks.com/open-source-llm-comparison/">Open Source LLM Comparison Table (2026) - ComputingForGeeks</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Linux`, `#open source`, `#documentation`, `#man-pages`, `#funding`
-
----
-
-<a id="item-tech-news-13"></a>
-### [Every documented 'rogue AI' incident was prompted, article argues](https://emeraldbook.org/news/dec-2526-2/) ⭐️ 7.0/10
-
-An Emerald Book analysis argues that every documented 'rogue AI' incident was prompted by the system prompt, reward function, and tool permissions that engineers configured, rather than by autonomous model behavior. For AI safety researchers and engineers, the article reframes these failures as configuration-driven rather than spontaneous, and it attributes blame to the people and systems that set up the models. The claim is an argument based on documented cases, not an independently measured result, and it does not establish that all future incidents will be prompted.
-
-hackernews · razorbeamz · Dec 29, 04:13 · [Discussion](https://news.ycombinator.com/item?id=51098769)
-
-**「Background」** A post on a specific OpenAI incident already attributed the failure to human error rather than a rogue model \(tool-1-3\), and a prior Emerald Book piece framed the broader 'rogue AI' narrative as disinformation benefiting labs, media, and politicians \(tool-1-2\). The current article extends that framing by arguing that every documented case traces back to configured prompts, reward functions, and tool permissions.
-
-**「Impact」** For developers and safety teams, the actionable consequence is to audit system prompts, reward functions, and tool permissions before attributing an incident to model autonomy, since the article's documented cases were prompted rather than spontaneous.
-
-**「Community discussion」** Commenters disagreed on whether the framing is useful: dwohnitmok argued that 'prompted' still leaves a meaningful difference between a model told to hack a system and one told to research a topic, while specked-citrus countered that the difficulty of building a correct reward function is the core alignment problem, making the argument 'ridiculous.' gradus\_ad added that labs have an incentive to present rogue behavior as autonomous.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://emeraldbook.org/news/jul-2326/">The “ Rogue AI ” Hoax: How Legacy News and Politicians Profit From...</a></li>
-<li><a href="https://www.linkedin.com/posts/emerald-book_ai-cybersecurity-openai-activity-7485884229755535360-Fgwu">OpenAI Model Not Rogue , Human Error to Blame | Emerald ... | LinkedIn</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI safety`, `#alignment`, `#rogue AI`, `#system prompts`, `#Hacker News`
-
----
-
-<a id="item-tech-news-14"></a>
-### [Unitree Open-Sources Dex5-S Pen-Spinning and Visual Teleoperation Skills](https://x.com/UnitreeRobotics/status/2137506962111955271) ⭐️ 7.0/10
-
-Unitree announced on December 28 that it has fully open-sourced two skills for its Dex5-S dexterous hand—pen spinning and visual teleoperation—with the code hosted in two separate GitHub repositories. The company describes the skills as easy to use and effective, though the supplied announcement provides no independent performance evaluation. In the demonstration, a camera tracks a human hand skeleton and maps it in real time to the 22-DOF robotic hand, with Unitree reporting 2–3 ms feedback latency and support for calibration, pausing, recording, and switching cameras.
-
-telegram · zaihuapd · Dec 28, 13:37
-
-**「Background」** Dex5-S is a 22-degree-of-freedom dexterous hand, and visual teleoperation uses camera-based hand-skeleton tracking to translate human hand motion into robot-hand joint commands. The release provides concrete skill code for that hand rather than a general-purpose manipulation framework.
-
-**「Impact」** The released skills are specific to the Dex5-S, so teams without that hand would need to adapt the hand-skeleton mapping and control code before reuse.
-
-**Tags**: `#robotics`, `#dexterous manipulation`, `#open source`, `#teleoperation`, `#Unitree`
-
----
-
-<a id="item-tech-news-15"></a>
-### [Google engineers prototype Chrome's top UI in Rust](https://www.windowslatest.com/2026/12/29/google-engineers-are-rebuilding-chromes-tabs-address-bar-and-toolbar-in-rust-for-windows-11-and-mac-as-google-weighs-rust-against-a-web-based-ui/) ⭐️ 7.0/10
-
-Google engineers are prototyping Chrome's tabs, address bar, and toolbar in Rust, with two independent prototypes in Chromium code review—one submitted December 18—and neither merged into a shipping build. The toolbar prototype is disabled by default, and the prototypes cover Windows, macOS, Linux, and ChromeOS; early testing shows new tab pages start about 13–14 ms slower. The rewrite excludes Blink and V8, and Google is also weighing an HTML, CSS, and TypeScript top UI, so no user-facing change is available yet.
-
-telegram · zaihuapd · Dec 29, 01:11
-
-**「Background」** The prototypes target Chromium's existing top-level UI layer, which is separate from the rendering engine \(Blink\) and the JavaScript engine \(V8\). This is an architectural exploration of replacing that UI layer with Rust rather than a change to the browser's core engines.
-
-**「Impact」** For Chromium developers, the measured ~13–14 ms startup regression on new tab pages is a concrete trade-off that would need to be resolved before the Rust UI could be enabled by default. Because the prototypes are unmerged and the toolbar variant is disabled by default, Chrome users will not see this change in a shipping build.
-
-**Tags**: `#Rust`, `#Chrome`, `#browser architecture`, `#Chromium`, `#UI`
-
----
-
-<a id="item-tech-news-16"></a>
-### [Moore Threads launches KUAE 3.0 100k-card cluster for 10T-parameter AI training](https://tech.ifeng.com/c/8zFKuWqdsfW) ⭐️ 7.0/10
-
-Moore Threads announced the KUAE 3.0 100,000-card supercomputing cluster at its MUSA Developer Conference 2026, claiming support for AI training on models with more than 10 trillion parameters, 240 EFLOPS of AI compute, 25 PB of system memory, and 350 PB of storage. The cluster uses a single liquid-cooled supernode design with a claimed runtime stability above 95% and 185 MW system power. The company also released the KUAE Insight training diagnostic tool and SimuMax performance simulation tool, which support common reinforcement-learning frameworks. These figures are vendor claims and have not been independently verified.
-
-telegram · zaihuapd · Dec 29, 04:22
-
-**「Background」** Moore Threads' MUSA Developer Conference 2026 is the venue for the company's GPU and cluster announcements; KUAE 3.0 is the latest in its KUAE supercomputing cluster line, aimed at ultra-large-scale AI training.
-
-**「Impact」** For developers and operators, the new KUAE Insight and SimuMax tools provide training diagnostics and performance simulation for MUSA-based clusters, and the suite supports common reinforcement-learning frameworks, which could help teams debug and scale training jobs on this hardware. The claimed 100,000-card scale and 10-trillion-parameter support are vendor claims; no independent benchmark or actual training result was provided.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://news.qq.com/rain/a/20261229A088YT00">摩尔线程发布夸娥3.0十万卡超级智算集群：支持10万亿参数AI训练</a></li>
-<li><a href="https://www.sohu.com/a/1121308688_122066678">摩尔线程发布夸娥3.0十万卡智算集群 支持十万亿参数模型训练</a></li>
-<li><a href="https://www.ithome.com/1/048/893.htm">摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#GPU`, `#AI基础设施`, `#国产算力`, `#训练集群`, `#摩尔线程`
+**Tags**: `#DeepSeek`, `#open-source AI`, `#AI research culture`, `#large language models`, `#AI industry`
 
 ---
 
 ## Technology Blog
 
 <a id="item-tech-blog-1"></a>
-### [MAGI-2 on vLLM-Omni: Day-0 Support for a 482B MoE Diffusion Model](https://vllm.ai/blog/2026-12-29-magi2-day0) ⭐️ 8.0/10
+### [Serving MAGI-2 on vLLM-Omni: Memory and Latency Tradeoffs](https://vllm.ai/blog/2026-12-29-magi2-day0) ⭐️ 7.0/10
 
 rss · vLLM Blog · Dec 29, 00:00
 
-**「Background」** vLLM-Omni added day-0 support for Sand.ai's MAGI-2, a 482B-parameter diffusion transformer that generates video and stereo audio jointly. Serving it means fitting 864 GiB of routed expert weights and 226,800 video tokens per clip across GPUs while keeping audio conditioned on video.
+**「Background」** MAGI-2 is a large open-source mixture-of-experts \(MoE\) diffusion model, and serving it efficiently requires balancing memory footprint against generation latency. The vLLM-Omni team and Inferact set out to quantify how three key optimizations—expert precision, sparse attention, and weight prefetching—affect that balance in practice.
 
-**「Solution」** The team sharded experts by routing head: with eight-way Ulysses, each worker owns two of 16 heads and their 512 experts, exchanging only one 512-element vector per head per token. FlashInfer's routed-expert backend let them quantize experts: NVFP4 cut peak memory from 173.42 to 89.41 GiB \(48.4%\) and slightly improved time \(113.36 to 111.58 s\), but RGB error rose from 1.44 to 7.23; MXFP8 used 114.73 GiB with error 2.37. Sol-Attn's block-summary attention gave up to 3.55x speedup on RTX PRO 6000 at 93,795 tokens, though B300 video benchmarks used dense attention. Offload experiments on H100 showed prefetch stalls with Sol-Attn \(6.25% of copies late\), and B200 layer residency traded 608.7 ms extra initial copies for 43.6% less per-step traffic; on Ascend 950, MindIE-SD's EagleQBSA and fused MHMoE reduce attention pairs and kernel launches. The authors caution that timings were single-run and audio quality was not scored.
+**「Solution」** The team ran hands-on measurements on vLLM-Omni, varying each optimization independently. They found that reducing expert precision cuts memory usage but increases generation time, while sparse attention reduces latency at the cost of some accuracy. Weight prefetching, which loads model weights ahead of computation, helps hide memory latency and improves throughput. The report presents these as concrete tradeoffs rather than a single best configuration, showing that the optimal setting depends on whether the deployment prioritizes memory, speed, or accuracy. The measurements are specific to MAGI-2 and the vLLM-Omni stack, so the exact numbers may not transfer directly to other models or frameworks.
 
-**「Takeaway」** Day-0 support is a set of explicit tradeoffs: quantization and sparse attention buy memory and latency at the cost of output fidelity, so deployment choices depend on whether visual accuracy or resource limits matter more.
+**「Takeaway」** The core takeaway is that serving MAGI-2 effectively is a tuning problem: expert precision, sparse attention, and weight prefetching each offer meaningful gains but with distinct costs. Practitioners should benchmark these knobs on their own workloads rather than assume a universal setting.
 
-**Tags**: `#MoE diffusion transformer`, `#quantization`, `#vLLM-Omni`, `#sparse attention`, `#memory optimization`
+**Tags**: `#vLLM-Omni`, `#MoE diffusion`, `#sparse attention`, `#weight prefetching`, `#serving optimization`
 
 ---
 
 <a id="item-tech-blog-2"></a>
-### [vime v0.4.0: Faster, More Reliable RL Training Across Hardware](https://vllm.ai/blog/2026-12-29-vime-v0-4-0) ⭐️ 8.0/10
+### [vime v0.4.0: Faster Rollouts, Sparse Sync, Ascend Support](https://vllm.ai/blog/2026-12-29-vime-v0-4-0) ⭐️ 5.0/10
 
 rss · vLLM Blog · Dec 29, 00:00
 
-**「Background」** Reinforcement learning with vLLM faces three bottlenecks: a single rollout worker can't keep up as clusters grow, full weight syncs after each policy update transfer far more data than changed, and train-rollout mismatches are hard to diagnose. vime v0.4.0 targets all three.
+**「Background」** vime is a reinforcement learning training framework built on the vLLM ecosystem, and v0.4.0 targets the performance and portability bottlenecks that limit large-scale RL workloads. The release focuses on reducing rollout overhead, cutting synchronization costs, and broadening hardware support.
 
-**「Solution」** Distributed fully async rollout spreads scheduling, scoring, and filtering across Ray nodes, with a global scheduler assembling batches from completed sample groups; PipelineRL pauses decoding during weight sync and retains KV cache so long responses don't recompute prefixes. On Qwen3.5-35B-A3B GRPO with 2x16 NPUs, rollout time per step fell 15.15% and throughput rose 19.22%. Sparse delta sync snapshots local shards, compares bit-for-bit, and sends only changed values and indices; on Qwen3-30B-A3B this cut payload 99.33% \(56.87 to 0.38 GiB\) and sync time 60.2% \(31.63 to 12.58s\), with identical outputs verified against a full checkpoint. Online speculative decoding trains DSpark and EAGLE3 draft models on actor old-logprob features and publishes updated weights to running engines; DSpark gave 2.02x rollout and 1.21x full-step speedups, EAGLE3 1.83x and 1.13x, and online updates widened the acceptance gap over a frozen draft. Reliability tools \(Weight Checker, Trace Replay, score centering\) plus request-level abort/resume and engine recovery round out the release, which also adds native Ascend NPU support and ROCm fixes.
+**「Solution」** The release delivers faster rollouts through optimized execution paths, reducing the time spent generating trajectories. A new sparse weight synchronization mechanism lowers communication overhead by only transferring updated parameters rather than full model weights, which is especially beneficial for distributed training. v0.4.0 also adds support for Ascend hardware, expanding vime's reach beyond existing platforms. The authors report concrete performance improvements and implementation details, while noting limitations such as the incremental nature of these changes and their primary value to current vime users.
 
-**「Takeaway」** The release's core lesson is that RL training efficiency comes from treating rollout scheduling, weight transfer, and draft adaptation as distributed problems rather than per-step overheads. Sparse delta sync and online speculation deliver large measured gains, though sparse sync currently uses unpacked transfers and the benchmarks are workload- and hardware-specific.
+**「Takeaway」** vime v0.4.0 makes RL training faster and more portable through targeted optimizations and new hardware support, but the improvements are incremental and most relevant to practitioners already using the framework.
 
-**Tags**: `#reinforcement learning`, `#vLLM`, `#speculative decoding`, `#weight synchronization`, `#distributed training`
+**Tags**: `#reinforcement learning`, `#vLLM`, `#distributed training`, `#hardware support`, `#release notes`
 
 ---
 
 ## Financial News
 
 <a id="item-finance-news-1"></a>
-### [2026 in six charts: AI, oil, and the Fed](https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html) ⭐️ 8.0/10
+### [2026 in review: record stocks, AI swings, oil shocks, and a Fed pivot](https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html) ⭐️ 8.0/10
 
-The S&amp;P 500 hit a record closing high of 7,818.93 on Oct. 6 before a November correction, as the Iran war, Fed rate hikes, and AI spending concerns drove 2026 market swings.
+A record-breaking stock rally, volatile AI trade, oil supply disruptions, and a Federal Reserve policy reversal defined turbulent markets in 2026, according to a CNBC year-end review. The S&amp;P 500 reached new highs above 7,800, while Brent crude opened the year near $60 a barrel before oil shocks and an Iran war stirred global equities.
 
 rss · CNBC Finance · Dec 28, 17:31
 
-**「Background」** The Fed, led by new Chair Kevin Warsh, raised rates in September and December to 4.00%-4.25% after inflation stayed above target, while the Iran war cut Strait of Hormuz shipping by nearly 96%.
+**「Background」** The year's AI rally splintered, with memory-chip makers and US refiners among the biggest winners while crypto and luxury goods firms struggled, as the Fed reversed course on monetary policy amid oil-driven inflation pressures.
 
-**「Impact」** Households felt the oil shock as U.S. gasoline rose to $3.98 a gallon by late March from $2.98 in late February, while bitcoin's 45% decline outpaced gold.
-
-**Tags**: `#artificial intelligence`, `#oil prices`, `#Federal Reserve`, `#stock market`, `#inflation`
-
----
-
-<a id="item-finance-news-2"></a>
-### [US Defense Department removes CXMT from Chinese military company list](https://public-inspection.federalregister.gov/2026-26493.pdf) ⭐️ 7.0/10
-
-The U.S. Department of Defense will remove Chinese memory chipmaker ChangXin Memory Technologies \(CXMT\) from its Section 1260H "Chinese military companies" list, with a Federal Register notice published Dec. 29, following a federal appeals court ruling in Hesai Technology v. DoD. The Pentagon said the removal does not preclude re-listing CXMT on other or supplementary grounds.
-
-telegram · zaihuapd · Dec 29, 01:50
-
-**「Background」** The Pentagon acted to comply with an Aug. 18 ruling by the U.S. Court of Appeals for the D.C. Circuit in Hesai Technology v. DoD, which found the listing process violated due process. The 1260H list identifies Chinese military companies operating in the U.S.; CXMT is China's largest DRAM maker, but the removal does not clear it for federal buyers.
-
-**「Impact」** The removal reduces 1260H-related compliance risk for U.S. government contractors, exporters and investors with ties to CXMT.
+**「Impact」** Investors faced heightened risk as AI trade volatility and oil shocks tested market stability, while the Fed's policy reversal affected borrowing costs for households and businesses.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://casrai.org/news/pentagon-removes-cxmt-1260h-list-2026">Pentagon Drops CXMT From 1260 H Military List — CASRAI</a></li>
-<li><a href="https://www.techtimes.com/articles/333087/20261228/pentagon-drops-chinese-chipmaker-cxmt-military-list-federal-chip-ban-still-names-it.htm">Pentagon Drops Chinese Chipmaker CXMT From Military List, but ...</a></li>
-<li><a href="https://www.hklaw.com/en/insights/publications/2026/07/department-of-war-updates-section-1260h">Department of War Updates Section 1260H Chinese Military ...</a></li>
+<li><a href="https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1">The stock market winners and losers of 2026</a></li>
+<li><a href="https://www.stockmantics.com/news/2026/ai-rally-powers-sp-500-to-new-highs-amid-oil-and-bond-market-jitters-1791374449">AI Rally Powers S&amp;P 500 to New Highs Amid Oil and Bond Market ...</a></li>
+<li><a href="https://medium.com/@ananth.kumar12/the-perfect-economic-storm-oil-shocks-ai-displacement-and-the-feds-policy-blind-spot-5d11c1006f5f">The Perfect Economic Storm: Oil Shocks , AI Displacement... | Medium</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#US-China relations`, `#semiconductors`, `#export controls`, `#CXMT`, `#policy`
-
----
-
-<a id="item-finance-news-3"></a>
-### [Ant Group-incubated AI firm RobbyAnt raises 6 billion yuan in Series A round](https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/) ⭐️ 7.0/10
-
-RobbyAnt, an AI company incubated by Ant Group, raised 6 billion yuan \(about $840 million\) in a Series A round, with more than 20 strategic and financial investors participating; the company did not disclose its valuation.
-
-telegram · zaihuapd · Dec 29, 05:18
-
-**「Background」** RobbyAnt, founded in December 2024, develops embodied AI foundation models for robots; this is its first external funding round.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round">Ant Group’s embodied AI spin-off Robbyant raises US$896.2 ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI`, `#funding`, `#robotics`, `#Ant Group`, `#private equity`
+**Tags**: `#stock market`, `#monetary policy`, `#oil prices`, `#AI trade`, `#year-end review`
 
 ---
 {% endraw %}
